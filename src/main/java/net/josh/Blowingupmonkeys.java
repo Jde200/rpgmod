@@ -1,7 +1,7 @@
 package net.josh;
 
 import net.fabricmc.api.ModInitializer;
-
+import net.josh.item.ModItems;
 import net.minecraft.resources.ResourceLocation;
 
 import org.slf4j.Logger;
@@ -13,7 +13,8 @@ public class Blowingupmonkeys implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		LOGGER.info("Hello Fabric world!");
+
+		ModItems.registerModItems();
 	}
 
 	public static ResourceLocation id(String path) {
