@@ -11,7 +11,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.core.Registry;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.CreativeModeTab;
 
 public class ModItems {
     public static final Item Ruby = registerItem("ruby", new Item(new FabricItemSettings()));
