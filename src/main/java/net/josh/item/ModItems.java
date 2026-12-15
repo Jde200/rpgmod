@@ -1,14 +1,15 @@
 package net.josh.item;
 
 import net.josh.Blowingupmonkeys;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Item;
 import net.minecraft.core.Registry;
-import net.minecraft.util.Indentifier;
+import net.minecraft.resources.ResourceLocation;
 
 public class ModItems {
 
     private static Item registerItem(String name, Item item) {
-        return Registry.register(Registries.ITEM, new I)
+        return Registry.register(BuiltInRegistries.ITEM, new ResourceLocation(Blowingupmonkeys.MOD_ID, name), item);
     }
 
     public static void registerModItems() {
